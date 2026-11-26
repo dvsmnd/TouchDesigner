@@ -1,0 +1,9 @@
+https://github.com/topics/touchdesigner-tool
+https://github.com/kevinraymond/touchdesigner-effects/tree/main
+https://github.com/function-store/FNSTools
+https://github.com/exsstas/TD-tutorials
+
+https://github.com/DBraun
+https://github.com/DBraun/TouchDesigner_Shared/tree/master
+https://github.com/raganmd
+https://github.com/raganmd/touchdesigner-style-ragan
